@@ -8,7 +8,8 @@
 #'
 #' @name infoveillance-package
 #'
-#' @import methods S7 data.table rtemis.core
+#' @import methods data.table rtemis.core
+#' @import S7, except = ":="
 "_PACKAGE"
 
 NULL
